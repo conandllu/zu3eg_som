@@ -2426,6 +2426,190 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "User:MLCC 1nF 50V ±10% X7R 0402"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1nF/50V"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://partdb.conandllu.cn/en/part/428/info"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Category" "Capacitors/MLCC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "FH"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "0402B102K500NT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturing Status" "Active"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB Footprint" "C0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB ID" "428"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Capacitor_SMD:C_0402_1005Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MLCC 1nF 50V ±10% X7R 0402_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MLCC 1nF 50V ±10% X7R 0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "User:MLCC 1uF 25V ±10% X5R 0402"
 			(pin_numbers
 				(hide yes)
@@ -5215,6 +5399,175 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "User:RES 100Kohm 1% 1/16W 0402"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100K"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://partdb.conandllu.cn/en/part/19/info"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Category" "Resistors/SMD-RES"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "0402WGF1003TCE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturing Status" "Active"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB Footprint" "R0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB ID" "19"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RES 100Kohm 1% 1/16W 0402_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RES 100Kohm 1% 1/16W 0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "User:RES 100ohm 1% 1/16W 0402"
 			(pin_numbers
 				(hide yes)
@@ -5345,6 +5698,175 @@
 				)
 			)
 			(symbol "RES 100ohm 1% 1/16W 0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "User:RES 10Kohm 1% 1/16W 0402"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim yes)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10K"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://partdb.conandllu.cn/en/part/5/info"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Category" "Resistors/SMD-RES"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "0402WGF1002TCE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturing Status" "Active"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB Footprint" "R0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB ID" "5"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "RES 10Kohm 1% 1/16W 0402_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RES 10Kohm 1% 1/16W 0402_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -6704,6 +7226,131 @@
 						)
 					)
 					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "User:TP_D1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TP_D1"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://partdb.conandllu.cn/en/part/524/info"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Category" "Connectors/TP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturing Status" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Part-DB ID" "524"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TestPoint:TestPoint_Pad_D1.0mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TP_D1_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TP_D1_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -18696,6 +19343,12 @@
 		(uuid "25848b0f-316c-4625-a789-0cad6512e863")
 	)
 	(junction
+		(at 278.13 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26d40904-3565-4903-be8b-28c5753f6d74")
+	)
+	(junction
 		(at 260.35 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18712,6 +19365,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ec7b23f-ac6c-4375-8f23-bc9d2f7d137d")
+	)
+	(junction
+		(at 280.67 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "341d9e37-3557-4bf6-b30a-09eac61b7f00")
+	)
+	(junction
+		(at 280.67 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3704d61b-0b2b-4e86-abfa-e0818fee4f54")
 	)
 	(junction
 		(at 283.21 184.15)
@@ -18742,6 +19407,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3af4b86e-24e4-4592-bd25-7473ab804606")
+	)
+	(junction
+		(at 271.78 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b89ec62-ed68-40e0-a1dc-425cd2e66526")
+	)
+	(junction
+		(at 262.89 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f8b20f7-27a9-4ce9-8eff-c0855162309f")
 	)
 	(junction
 		(at 283.21 226.06)
@@ -18786,6 +19463,18 @@
 		(uuid "4aa1b73e-dfad-42df-837e-3e86e08ce775")
 	)
 	(junction
+		(at 278.13 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ee9e6af-6a5c-42fc-9e4d-d23ac468b4be")
+	)
+	(junction
+		(at 290.83 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f7c2503-d755-4e69-bd4a-88278c68be51")
+	)
+	(junction
 		(at 58.42 212.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18816,6 +19505,12 @@
 		(uuid "5b064188-c935-4da5-8feb-bf6f3a536d74")
 	)
 	(junction
+		(at 254 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "61d7cf0d-bb5b-4449-aa06-9d619abcea76")
+	)
+	(junction
 		(at 260.35 226.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18832,6 +19527,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6470e3ed-5080-453a-a425-f7f4913a04a3")
+	)
+	(junction
+		(at 323.85 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66ac1719-5bb4-49cc-83fa-8e23a353bcc2")
 	)
 	(junction
 		(at 283.21 186.69)
@@ -18876,6 +19577,12 @@
 		(uuid "7c89671b-6e4c-41f3-8fb1-c0a297956696")
 	)
 	(junction
+		(at 337.82 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "813eafe4-6309-40b3-bddf-4907e513f546")
+	)
+	(junction
 		(at 283.21 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -18892,6 +19599,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "871c042d-9142-4ed4-94a6-8a2cbdbe5dac")
+	)
+	(junction
+		(at 290.83 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87a7f7f7-40e8-406e-a383-a8c2922f54db")
+	)
+	(junction
+		(at 337.82 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d24cc18-5a97-4f31-9af8-02f75b776a83")
 	)
 	(junction
 		(at 58.42 168.91)
@@ -18972,10 +19691,22 @@
 		(uuid "a6e91c11-065d-48cc-acee-ce08b09fb92f")
 	)
 	(junction
+		(at 346.71 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a9ffd55c-7429-4018-83ec-9f847be950ca")
+	)
+	(junction
 		(at 283.21 223.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac06c050-4b86-4551-8c7e-0f36e9c6c6eb")
+	)
+	(junction
+		(at 323.85 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae8cd6b4-323b-4450-a10b-4f2d216d35fa")
 	)
 	(junction
 		(at 165.1 41.91)
@@ -19024,6 +19755,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c167d555-3dd7-4f6e-91f4-c64d6bd9464e")
+	)
+	(junction
+		(at 290.83 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c25d7c90-d326-4c4c-b011-e067c480a1c3")
 	)
 	(junction
 		(at 332.74 212.09)
@@ -19086,6 +19823,18 @@
 		(uuid "da03b317-bda4-4b26-b89a-a71d951035b6")
 	)
 	(junction
+		(at 337.82 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "da685a31-4dbb-474f-8498-0f28d751b078")
+	)
+	(junction
+		(at 262.89 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db2f8ecf-f71d-4370-88da-e58c0e7ad6ea")
+	)
+	(junction
 		(at 332.74 222.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19122,6 +19871,24 @@
 		(uuid "e47b7d70-c8e3-4959-af29-9cf3a592551a")
 	)
 	(junction
+		(at 271.78 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea1389fe-6665-46d6-9dd8-16645682b449")
+	)
+	(junction
+		(at 254 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebb29122-b21b-4c05-a74d-3d52be444cc3")
+	)
+	(junction
+		(at 346.71 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebe5f693-d4e2-485f-8f0d-cff844bda0ad")
+	)
+	(junction
 		(at 58.42 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19132,6 +19899,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0d605b9-5ce5-4c55-98c5-dbb10bcb7bb8")
+	)
+	(junction
+		(at 290.83 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f1d13f73-9aff-4203-bdf7-eb6f165832d9")
 	)
 	(junction
 		(at 283.21 236.22)
@@ -19309,6 +20082,36 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 82.55) (xy 323.85 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06906271-63ba-4df2-ad9e-e5523310487d")
+	)
+	(wire
+		(pts
+			(xy 254 99.06) (xy 254 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06a2dbdb-e6ac-4ef3-b067-4f543b61d858")
+	)
+	(wire
+		(pts
+			(xy 346.71 97.79) (xy 346.71 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07117dd6-f78a-4246-b141-f75974f68a71")
+	)
+	(wire
+		(pts
 			(xy 166.37 186.69) (xy 142.24 186.69)
 		)
 		(stroke
@@ -19419,6 +20222,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 77.47) (xy 293.37 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1079aa4e-23a0-4e02-b89e-e59b1dc16332")
+	)
+	(wire
+		(pts
 			(xy 260.35 194.31) (xy 260.35 199.39)
 		)
 		(stroke
@@ -19466,6 +20279,16 @@
 			(type default)
 		)
 		(uuid "139975ab-20a0-4c1c-b82d-c4d682519d1c")
+	)
+	(wire
+		(pts
+			(xy 271.78 91.44) (xy 271.78 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13ac5090-59c2-407d-8243-a585b933822d")
 	)
 	(wire
 		(pts
@@ -19559,6 +20382,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 73.66) (xy 321.31 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d1ea71-d557-4458-9b28-3a4018197933")
+	)
+	(wire
+		(pts
 			(xy 185.42 96.52) (xy 162.56 96.52)
 		)
 		(stroke
@@ -19589,6 +20422,16 @@
 	)
 	(wire
 		(pts
+			(xy 323.85 92.71) (xy 323.85 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b613fd5-9c97-4131-b41a-0b81f32283da")
+	)
+	(wire
+		(pts
 			(xy 36.83 184.15) (xy 40.64 184.15)
 		)
 		(stroke
@@ -19606,6 +20449,16 @@
 			(type default)
 		)
 		(uuid "1d1905fe-3f62-440f-8de1-fb13ea2443d0")
+	)
+	(wire
+		(pts
+			(xy 254 101.6) (xy 262.89 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d57f6e1-b81a-4377-a7da-a185aefa2e3c")
 	)
 	(wire
 		(pts
@@ -19646,6 +20499,16 @@
 			(type default)
 		)
 		(uuid "211ab716-e156-4968-9af2-71448b2d3a3e")
+	)
+	(wire
+		(pts
+			(xy 280.67 91.44) (xy 280.67 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "213775ad-1017-402c-a091-77b53fecd76a")
 	)
 	(wire
 		(pts
@@ -19749,6 +20612,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 99.06) (xy 271.78 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bc8d538-ea7f-4ba8-a53d-8d22bc020ace")
+	)
+	(wire
+		(pts
 			(xy 274.32 165.1) (xy 283.21 165.1)
 		)
 		(stroke
@@ -19766,6 +20639,16 @@
 			(type default)
 		)
 		(uuid "2c088f26-7879-4039-8708-2ba327179d9b")
+	)
+	(wire
+		(pts
+			(xy 323.85 90.17) (xy 321.31 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c4fba02-8c8a-4b77-a456-de1aa06f00d6")
 	)
 	(wire
 		(pts
@@ -19816,6 +20699,16 @@
 			(type default)
 		)
 		(uuid "302b798a-20b4-4161-b351-ddee1f0084e9")
+	)
+	(wire
+		(pts
+			(xy 337.82 78.74) (xy 337.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31341e8c-fc26-46fe-8d5c-90f1bd3d3e70")
 	)
 	(wire
 		(pts
@@ -19969,6 +20862,26 @@
 	)
 	(wire
 		(pts
+			(xy 323.85 78.74) (xy 326.39 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b4f730c-0943-4579-b8d1-ede8967fc290")
+	)
+	(wire
+		(pts
+			(xy 280.67 83.82) (xy 290.83 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b8c6a12-d9af-4e4e-aef3-9589c6b82098")
+	)
+	(wire
+		(pts
 			(xy 48.26 163.83) (xy 58.42 163.83)
 		)
 		(stroke
@@ -20119,6 +21032,16 @@
 	)
 	(wire
 		(pts
+			(xy 295.91 90.17) (xy 295.91 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4899d7f4-4b2e-4e0f-ba6a-400877ec5941")
+	)
+	(wire
+		(pts
 			(xy 288.29 220.98) (xy 283.21 220.98)
 		)
 		(stroke
@@ -20199,6 +21122,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 82.55) (xy 346.71 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c38abab-7d60-48b0-a0a0-2693ec743a10")
+	)
+	(wire
+		(pts
 			(xy 264.16 179.07) (xy 260.35 179.07)
 		)
 		(stroke
@@ -20229,6 +21162,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 83.82) (xy 280.67 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fa92348-5997-4181-9958-dca1131c0851")
+	)
+	(wire
+		(pts
 			(xy 54.61 76.2) (xy 76.2 76.2)
 		)
 		(stroke
@@ -20236,6 +21179,16 @@
 			(type default)
 		)
 		(uuid "50388bff-982e-4ddb-ab05-af0f901dbad3")
+	)
+	(wire
+		(pts
+			(xy 271.78 101.6) (xy 280.67 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "510d4524-2c9a-4a1b-96b8-a1e961df8ad3")
 	)
 	(wire
 		(pts
@@ -20399,6 +21352,16 @@
 	)
 	(wire
 		(pts
+			(xy 334.01 78.74) (xy 337.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5afc71e7-ed2e-4284-bafb-9940a3f62a87")
+	)
+	(wire
+		(pts
 			(xy 283.21 228.6) (xy 283.21 226.06)
 		)
 		(stroke
@@ -20499,6 +21462,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 95.25) (xy 337.82 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "617475b5-3732-4a35-9b80-b251d7761fff")
+	)
+	(wire
+		(pts
 			(xy 48.26 168.91) (xy 58.42 168.91)
 		)
 		(stroke
@@ -20589,6 +21562,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 91.44) (xy 262.89 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ada5a3-6f05-4549-9f98-8267379ae651")
+	)
+	(wire
+		(pts
 			(xy 332.74 222.25) (xy 332.74 224.79)
 		)
 		(stroke
@@ -20596,6 +21579,16 @@
 			(type default)
 		)
 		(uuid "64b8b2f4-b399-4796-bf18-b23a27539ead")
+	)
+	(wire
+		(pts
+			(xy 323.85 82.55) (xy 323.85 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6510e942-04a4-40de-8ea9-36efb1a0ea3b")
 	)
 	(wire
 		(pts
@@ -20749,6 +21742,16 @@
 	)
 	(wire
 		(pts
+			(xy 323.85 87.63) (xy 323.85 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6df2a049-c956-4ead-893c-29b55884a7bd")
+	)
+	(wire
+		(pts
 			(xy 356.87 165.1) (xy 359.41 165.1)
 		)
 		(stroke
@@ -20796,6 +21799,26 @@
 			(type default)
 		)
 		(uuid "73124d34-354b-4a33-9e44-234914deb028")
+	)
+	(wire
+		(pts
+			(xy 346.71 85.09) (xy 321.31 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7480fd99-a4d5-4017-9b32-fc6eb2016079")
+	)
+	(wire
+		(pts
+			(xy 290.83 83.82) (xy 298.45 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74bd69aa-209b-4448-8d42-eabcf986d513")
 	)
 	(wire
 		(pts
@@ -20909,6 +21932,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 81.28) (xy 254 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d8237b0-1709-4930-a7c2-526347b1a30f")
+	)
+	(wire
+		(pts
 			(xy 260.35 220.98) (xy 264.16 220.98)
 		)
 		(stroke
@@ -20956,6 +21989,26 @@
 			(type default)
 		)
 		(uuid "815cd673-1422-4a79-8eb8-2936750a78e8")
+	)
+	(wire
+		(pts
+			(xy 298.45 90.17) (xy 295.91 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82df6553-aae4-4367-ba73-2505f72c17f7")
+	)
+	(wire
+		(pts
+			(xy 278.13 73.66) (xy 298.45 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82fc2a51-ab62-463a-8cad-66d0a61be04c")
 	)
 	(wire
 		(pts
@@ -21009,6 +22062,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 81.28) (xy 262.89 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84cd6bcc-4903-4430-8e27-ff8b5b2e89a0")
+	)
+	(wire
+		(pts
 			(xy 332.74 196.85) (xy 332.74 199.39)
 		)
 		(stroke
@@ -21049,6 +22112,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 91.44) (xy 290.83 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86367134-91b2-4928-a181-25534ccfe14b")
+	)
+	(wire
+		(pts
 			(xy 40.64 153.67) (xy 36.83 153.67)
 		)
 		(stroke
@@ -21066,6 +22139,16 @@
 			(type default)
 		)
 		(uuid "876b8ee8-e726-460d-ad7f-775969f3ee58")
+	)
+	(wire
+		(pts
+			(xy 337.82 76.2) (xy 337.82 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "879bf095-3319-47e3-8919-6e62fd56d319")
 	)
 	(wire
 		(pts
@@ -21196,6 +22279,16 @@
 			(type default)
 		)
 		(uuid "8e11b8a7-26cd-4fbc-a94f-e97419485795")
+	)
+	(wire
+		(pts
+			(xy 254 81.28) (xy 254 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e64cee7-a796-47e3-916a-ea7890c1afb4")
 	)
 	(wire
 		(pts
@@ -21389,6 +22482,16 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 77.47) (xy 278.13 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e14fcf4-4d25-4a26-902a-83bbd169e7fa")
+	)
+	(wire
+		(pts
 			(xy 58.42 173.99) (xy 63.5 173.99)
 		)
 		(stroke
@@ -21519,6 +22622,16 @@
 	)
 	(wire
 		(pts
+			(xy 278.13 69.85) (xy 280.67 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a83e2ef5-f6f6-44f3-821f-cac1d5459a78")
+	)
+	(wire
+		(pts
 			(xy 260.35 205.74) (xy 264.16 205.74)
 		)
 		(stroke
@@ -21546,6 +22659,26 @@
 			(type default)
 		)
 		(uuid "a8ce3e42-6115-47a6-8df1-baa420a8abe3")
+	)
+	(wire
+		(pts
+			(xy 334.01 76.2) (xy 337.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a92ec915-255b-409a-9625-34f3bf338515")
+	)
+	(wire
+		(pts
+			(xy 337.82 78.74) (xy 337.82 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9dc849d-9671-42ab-bc82-fccd653e11d9")
 	)
 	(wire
 		(pts
@@ -21639,6 +22772,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 99.06) (xy 262.89 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad670ef8-3d70-4ddb-8a20-966515bbefd8")
+	)
+	(wire
+		(pts
 			(xy 71.12 194.31) (xy 101.6 194.31)
 		)
 		(stroke
@@ -21649,6 +22792,26 @@
 	)
 	(wire
 		(pts
+			(xy 321.31 78.74) (xy 323.85 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae3bcf37-e0de-4cb1-bbb9-ba0d8c8fe0ae")
+	)
+	(wire
+		(pts
+			(xy 280.67 101.6) (xy 290.83 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af11cb17-b9e7-4b34-af44-0fd2a426e840")
+	)
+	(wire
+		(pts
 			(xy 71.12 161.29) (xy 101.6 161.29)
 		)
 		(stroke
@@ -21656,6 +22819,16 @@
 			(type default)
 		)
 		(uuid "af89cd07-1240-4524-a554-f1aff752ce75")
+	)
+	(wire
+		(pts
+			(xy 337.82 71.12) (xy 337.82 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afb7430f-f43d-49d5-a463-102be44d724b")
 	)
 	(wire
 		(pts
@@ -21939,6 +23112,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 86.36) (xy 298.45 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3eaaf55-ecc2-4417-9a28-4b4a8a5a667b")
+	)
+	(wire
+		(pts
 			(xy 58.42 166.37) (xy 58.42 163.83)
 		)
 		(stroke
@@ -21946,6 +23129,16 @@
 			(type default)
 		)
 		(uuid "c402677f-02a5-4137-a273-87e52869595c")
+	)
+	(wire
+		(pts
+			(xy 321.31 76.2) (xy 326.39 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c49d5a45-2b46-4001-85a6-32bff8e22371")
 	)
 	(wire
 		(pts
@@ -21969,6 +23162,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 86.36) (xy 290.83 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c62f56ae-ffd2-4af4-b646-c971b1ffff56")
+	)
+	(wire
+		(pts
 			(xy 185.42 63.5) (xy 162.56 63.5)
 		)
 		(stroke
@@ -21976,6 +23179,16 @@
 			(type default)
 		)
 		(uuid "c778b515-dba6-4462-af7d-bbfc668a807a")
+	)
+	(wire
+		(pts
+			(xy 278.13 69.85) (xy 278.13 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c786e2ef-a045-4463-adb0-d9716a03e8c0")
 	)
 	(wire
 		(pts
@@ -22009,6 +23222,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 101.6) (xy 290.83 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca65b810-6736-4c4c-9fd4-0cf94f1ad2a7")
+	)
+	(wire
+		(pts
 			(xy 63.5 201.93) (xy 58.42 201.93)
 		)
 		(stroke
@@ -22026,6 +23249,16 @@
 			(type default)
 		)
 		(uuid "cd1a057b-1557-48ab-a2d2-27d8e6500880")
+	)
+	(wire
+		(pts
+			(xy 280.67 99.06) (xy 280.67 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce16d73a-8fd0-4c85-9bf2-0933efcebc34")
 	)
 	(wire
 		(pts
@@ -22079,6 +23312,26 @@
 	)
 	(wire
 		(pts
+			(xy 275.59 69.85) (xy 278.13 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1a8f938-f424-41ab-a7d0-28b67ac5e9d8")
+	)
+	(wire
+		(pts
+			(xy 254 69.85) (xy 267.97 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1dd2f5a-5616-4c76-ac52-026d57f844dd")
+	)
+	(wire
+		(pts
 			(xy 58.42 196.85) (xy 63.5 196.85)
 		)
 		(stroke
@@ -22116,6 +23369,16 @@
 			(type default)
 		)
 		(uuid "d374b686-6b94-4351-8aa8-90757d71d1ee")
+	)
+	(wire
+		(pts
+			(xy 280.67 77.47) (xy 278.13 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3bd7232-104f-4658-80b7-45c58a864bec")
 	)
 	(wire
 		(pts
@@ -22359,6 +23622,16 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 69.85) (xy 290.83 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e8f332-ecf5-4ef5-a80a-7eff8aa834d7")
+	)
+	(wire
+		(pts
 			(xy 185.42 71.12) (xy 162.56 71.12)
 		)
 		(stroke
@@ -22376,6 +23649,16 @@
 			(type default)
 		)
 		(uuid "e5c0817c-ac19-4545-968c-0f9a1eb18d2b")
+	)
+	(wire
+		(pts
+			(xy 346.71 95.25) (xy 346.71 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6872dd2-1951-4f3f-b775-a12a9f940b2b")
 	)
 	(wire
 		(pts
@@ -22409,6 +23692,26 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 78.74) (xy 271.78 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8f735be-159b-48cd-ad47-e92497d232af")
+	)
+	(wire
+		(pts
+			(xy 295.91 101.6) (xy 290.83 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea00e55f-0e11-4892-bb9c-180a02bca4ec")
+	)
+	(wire
+		(pts
 			(xy 69.85 36.83) (xy 72.39 36.83)
 		)
 		(stroke
@@ -22416,6 +23719,16 @@
 			(type default)
 		)
 		(uuid "ea0f8ce1-1115-4b69-94a3-5b064c63684e")
+	)
+	(wire
+		(pts
+			(xy 288.29 69.85) (xy 290.83 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea3d933b-7c1e-4391-bf73-2d0108746837")
 	)
 	(wire
 		(pts
@@ -22436,6 +23749,16 @@
 			(type default)
 		)
 		(uuid "eba15401-5cb4-4cee-bc95-5bcd6ab65810")
+	)
+	(wire
+		(pts
+			(xy 288.29 77.47) (xy 290.83 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed50e675-0acf-466f-bdfa-731e53c7a51d")
 	)
 	(wire
 		(pts
@@ -22509,6 +23832,26 @@
 	)
 	(wire
 		(pts
+			(xy 290.83 99.06) (xy 290.83 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f02e6c81-48e2-4101-83d9-162ac6944e2f")
+	)
+	(wire
+		(pts
+			(xy 262.89 101.6) (xy 271.78 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f058c8b1-e9ab-4e45-bd13-bc9b2b822e3c")
+	)
+	(wire
+		(pts
 			(xy 328.93 201.93) (xy 332.74 201.93)
 		)
 		(stroke
@@ -22526,6 +23869,16 @@
 			(type default)
 		)
 		(uuid "f21f1982-1853-4255-9608-3dacfb48b41d")
+	)
+	(wire
+		(pts
+			(xy 337.82 97.79) (xy 346.71 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f292bed3-f687-4c3c-b251-ed50f1c7c158")
 	)
 	(wire
 		(pts
@@ -22569,6 +23922,16 @@
 	)
 	(wire
 		(pts
+			(xy 254 67.31) (xy 254 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5fcf24c-65a1-4792-83a7-d193d5d97098")
+	)
+	(wire
+		(pts
 			(xy 71.12 189.23) (xy 101.6 189.23)
 		)
 		(stroke
@@ -22586,6 +23949,16 @@
 			(type default)
 		)
 		(uuid "f66536df-77e6-4680-94f2-1e0887222383")
+	)
+	(wire
+		(pts
+			(xy 262.89 81.28) (xy 298.45 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b20836-9e8d-478d-852b-bedd6346f44b")
 	)
 	(wire
 		(pts
@@ -22656,6 +24029,16 @@
 			(type default)
 		)
 		(uuid "f852f693-97ec-4935-918e-4175dd678487")
+	)
+	(wire
+		(pts
+			(xy 346.71 85.09) (xy 346.71 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f87b681c-55a6-4a41-8e92-51f034d642b2")
 	)
 	(wire
 		(pts
@@ -22756,6 +24139,16 @@
 			(type default)
 		)
 		(uuid "fe00f97e-1b62-46bb-b96b-1d952201f149")
+	)
+	(wire
+		(pts
+			(xy 321.31 87.63) (xy 323.85 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff8567ac-8e09-4d1b-8479-2582a3fe2397")
 	)
 	(label "PL_DDR4_DQS0_P"
 		(at 185.42 66.04 180)
@@ -24186,6 +25579,99 @@
 		)
 	)
 	(symbol
+		(lib_id "User:TP_D1")
+		(at 326.39 82.55 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "163a2dad-b85c-4bd1-b98c-067cdf7b915b")
+		(property "Reference" "TP3"
+			(at 324.104 81.788 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TP_D1"
+			(at 330.708 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 326.39 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/524/info"
+			(at 326.39 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 326.39 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Connectors/TP"
+			(at 326.39 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" ""
+			(at 326.39 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "524"
+			(at 326.39 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "16cd80b6-258f-47ff-be10-01acc4bb01a2")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "User:RES 39.2ohm 1% 1/16W 0402")
 		(at 67.31 196.85 90)
 		(unit 1)
@@ -24422,6 +25908,129 @@
 			(project ""
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:RES 10Kohm 1% 1/16W 0402")
+		(at 330.2 76.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ba0eacd-b1fb-4f44-bae6-9a13d86c6d14")
+		(property "Reference" "R81"
+			(at 327.152 75.438 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 331.978 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 330.2 77.978 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/5/info"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Resistors/SMD-RES"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "R0402"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "5"
+			(at 330.2 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ff69378a-6cde-4e57-a7af-4cd4d9a5014b")
+		)
+		(pin "2"
+			(uuid "b094cd68-5153-4375-a6a7-89ce558a39a3")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -25954,6 +27563,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V0")
+		(at 254 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3855af29-07a6-4f81-b504-24460acf0d58")
+		(property "Reference" "#PWR080"
+			(at 254 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCCO_PL_DDR"
+			(at 254 63.754 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 254 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 254 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 254 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "38a688ff-a548-4940-a65e-4ea5e9b5ee7b")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "MT40A512M16LY-062E_1")
 		(lib_id "User:MT40A512M16LY-062E")
 		(at 308.61 196.85 0)
@@ -26414,6 +28088,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V0")
+		(at 271.78 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39637c92-6bf1-46fa-9809-25b5c65f41ed")
+		(property "Reference" "#PWR083"
+			(at 271.78 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PL_DDR4_VTT"
+			(at 271.78 75.184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 271.78 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ed3434e-87e8-4bb5-9808-c8431b4e4d53")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "User:RES 1Kohm 1% 1/16W 0402")
 		(at 66.04 36.83 90)
 		(unit 1)
@@ -26721,32 +28460,34 @@
 		)
 	)
 	(symbol
-		(lib_id "User:TPS51200DRC")
-		(at 298.45 63.5 0)
+		(lib_id "User:RES 10Kohm 1% 1/16W 0402")
+		(at 271.78 69.85 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4a8f06ff-fa10-46cf-aba1-00186302116b")
-		(property "Reference" "U4"
-			(at 290.576 52.324 0)
+		(uuid "49c6dfec-633d-44b0-b0f1-94f3f81307a6")
+		(property "Reference" "R79"
+			(at 268.224 68.834 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "TPS51200DRC"
-			(at 296.164 74.93 0)
+		(property "Value" "10K"
+			(at 273.558 69.85 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm"
-			(at 298.45 63.5 0)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 271.78 71.628 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26754,8 +28495,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://partdb.conandllu.cn/en/part/545/info"
-			(at 298.45 63.5 0)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/5/info"
+			(at 271.78 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26764,7 +28505,128 @@
 			)
 		)
 		(property "Description" ""
-			(at 298.45 63.5 0)
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Resistors/SMD-RES"
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "R0402"
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "5"
+			(at 271.78 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b50a06ba-a882-4fb9-ae46-8027528a4f2d")
+		)
+		(pin "2"
+			(uuid "2f56a19f-b918-49fb-bce7-f456a54d1a67")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "R79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:TPS51200DRC")
+		(at 309.88 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a8f06ff-fa10-46cf-aba1-00186302116b")
+		(property "Reference" "U4"
+			(at 302.006 70.104 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS51200DRC"
+			(at 307.594 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SON:VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm"
+			(at 309.88 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/545/info"
+			(at 309.88 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 309.88 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26773,7 +28635,7 @@
 			)
 		)
 		(property "Category" "ICs/Power"
-			(at 298.45 63.5 0)
+			(at 309.88 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26782,7 +28644,7 @@
 			)
 		)
 		(property "Manufacturer" "TI"
-			(at 298.45 63.5 0)
+			(at 309.88 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26791,7 +28653,7 @@
 			)
 		)
 		(property "MPN" "TPS51200DRCR"
-			(at 298.45 63.5 0)
+			(at 309.88 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26800,7 +28662,7 @@
 			)
 		)
 		(property "Manufacturing Status" ""
-			(at 298.45 63.5 0)
+			(at 309.88 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26809,7 +28671,7 @@
 			)
 		)
 		(property "Part-DB ID" "545"
-			(at 298.45 63.5 0)
+			(at 309.88 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27774,6 +29636,248 @@
 		)
 	)
 	(symbol
+		(lib_id "User:MLCC 10uF 6.3V ±20% X5R 0402")
+		(at 262.89 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5fa23949-cdcf-4a2b-b2a4-fa59332b8993")
+		(property "Reference" "C90"
+			(at 259.588 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF/6.3V"
+			(at 266.446 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 261.9248 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/440/info"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "440"
+			(at 262.89 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9d4399fa-8d29-4bd1-8a43-f06208b10cb5")
+		)
+		(pin "1"
+			(uuid "dfec803a-2914-4386-8202-191ac06d6dbe")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 1nF 50V ±10% X7R 0402")
+		(at 284.48 69.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "60cfa45d-cc6e-4e53-86b1-caddf903269d")
+		(property "Reference" "C87"
+			(at 280.162 68.834 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1nF/50V"
+			(at 290.576 68.834 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 288.29 68.8848 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/428/info"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "FH"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402B102K500NT"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "428"
+			(at 284.48 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e981aeb2-acc9-4d1a-b4cc-811ed7359db6")
+		)
+		(pin "2"
+			(uuid "9697fa7d-456e-4157-93d2-ef1fcd38da5d")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+1V0")
 		(at 43.18 208.28 90)
 		(unit 1)
@@ -27833,6 +29937,71 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "#PWR077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 293.37 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6881befa-a9bc-4d90-a1ee-8a70ee3d6acd")
+		(property "Reference" "#PWR082"
+			(at 299.72 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 296.926 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 293.37 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 293.37 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "879cd869-5a05-499a-be0a-9ed4310afa09")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -28946,6 +31115,127 @@
 		)
 	)
 	(symbol
+		(lib_id "User:RES 100Kohm 1% 1/16W 0402")
+		(at 330.2 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7edfbead-0ee4-4a80-8ca0-bbd50bbc4b7e")
+		(property "Reference" "R82"
+			(at 325.12 77.978 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100K"
+			(at 330.2 78.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 330.2 80.518 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/19/info"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Resistors/SMD-RES"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1003TCE"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "R0402"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "19"
+			(at 330.2 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c898cb33-b386-4e96-a702-e2709df27407")
+		)
+		(pin "1"
+			(uuid "90395dbc-6948-4312-ae5f-10350df4b9cf")
+		)
+		(instances
+			(project ""
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "R82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "User:RES 39.2ohm 1% 1/16W 0402")
 		(at 67.31 163.83 90)
 		(unit 1)
@@ -29973,6 +32263,192 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "C71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 10uF 6.3V ±20% X5R 0402")
+		(at 254 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "957c97a0-eec4-4963-86b6-69b2437cbde8")
+		(property "Reference" "C89"
+			(at 250.698 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF/6.3V"
+			(at 257.556 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 253.0348 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/440/info"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "440"
+			(at 254 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4cfd98c2-9003-476a-9f45-1d37ae13a059")
+		)
+		(pin "1"
+			(uuid "71c70880-667d-463c-bb7c-560f079df7ce")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 290.83 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "98264cfe-4690-4b04-837c-924555c4e74a")
+		(property "Reference" "#PWR081"
+			(at 290.83 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 290.83 107.696 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 290.83 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 290.83 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "80fbc7eb-c6a0-49d5-bb6a-0f0e3bd7494a")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -31145,6 +33621,194 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "C70")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+1V0")
+		(at 337.82 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b641d2b9-a34e-47d1-bff4-6f080695c546")
+		(property "Reference" "#PWR084"
+			(at 337.82 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PL_DDR4_2V5"
+			(at 337.82 67.564 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 337.82 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 337.82 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4f92eba0-0052-46cf-b3ef-6fdc11eb5974")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:RES 10Kohm 1% 1/16W 0402")
+		(at 284.48 77.47 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b717bbad-8493-43ec-8ee2-10295482080e")
+		(property "Reference" "R80"
+			(at 286.512 75.438 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 286.258 77.47 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 284.48 79.248 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/5/info"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Resistors/SMD-RES"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1002TCE"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "R0402"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "5"
+			(at 284.48 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8ce5cc80-f6ee-49aa-9578-34592f5bfe5a")
+		)
+		(pin "2"
+			(uuid "1a5b43dd-5a2a-466e-ac99-38eb943cb54a")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -32366,6 +35030,71 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 346.71 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce500698-bc1a-4593-a5bb-8f1b57e0817a")
+		(property "Reference" "#PWR087"
+			(at 346.71 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 346.71 103.886 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 346.71 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 346.71 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "30eebb9d-fd07-4816-8ccf-098de6818e80")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -35110,6 +37839,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+1V0")
+		(at 346.71 82.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "de6b80ca-d252-486a-a883-81bc0f0634d7")
+		(property "Reference" "#PWR086"
+			(at 346.71 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PL_DDR4_VTTREF"
+			(at 346.71 78.994 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 346.71 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+1V0\""
+			(at 346.71 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "65269305-05fe-4b8c-b076-dabcc8f1f88e")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "User:MLCC 100nF 16V ±10% X7R 0402")
 		(at 44.45 199.39 90)
 		(unit 1)
@@ -35225,6 +38019,127 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "C82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 10uF 6.3V ±20% X5R 0402")
+		(at 271.78 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e21c377c-0a0f-49c6-a39c-8a20e5b14662")
+		(property "Reference" "C92"
+			(at 268.478 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF/6.3V"
+			(at 275.336 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 270.8148 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/440/info"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "440"
+			(at 271.78 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b4aa1b65-e029-483e-a667-acdbfb1d6ff0")
+		)
+		(pin "1"
+			(uuid "66660b99-5180-40c2-a484-68a156cf6653")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -35411,6 +38326,248 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 10uF 6.3V ±20% X5R 0402")
+		(at 290.83 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1d6e459-16d0-43e6-b87e-1aec0309deee")
+		(property "Reference" "C88"
+			(at 287.528 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF/6.3V"
+			(at 294.386 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 289.8648 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/440/info"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "440"
+			(at 290.83 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6776fe00-6601-4ff8-8507-485cea40f140")
+		)
+		(pin "1"
+			(uuid "dc4890a1-ad61-4c41-8942-aba2e40a7880")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 100nF 16V ±10% X7R 0402")
+		(at 346.71 91.44 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f2fb9072-9c29-48e7-b58b-62d3462b6fc7")
+		(property "Reference" "C94"
+			(at 343.408 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF/16V"
+			(at 350.266 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 345.7448 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/462/info"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "462"
+			(at 346.71 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0eee43ae-d908-4a68-a717-c31f1564a65e")
+		)
+		(pin "2"
+			(uuid "2a5a89f9-16a5-4e07-8e5f-13543d16e87d")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C94")
 					(unit 1)
 				)
 			)
@@ -35774,6 +38931,313 @@
 			(project "ZU3_SOM"
 				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
 					(reference "R76")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 10uF 6.3V ±20% X5R 0402")
+		(at 280.67 95.25 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f8147618-582f-444c-8430-27ab5edcdbce")
+		(property "Reference" "C91"
+			(at 277.368 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10uF/6.3V"
+			(at 284.226 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 279.7048 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/440/info"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A106MQ5NUNC"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" "Active"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "440"
+			(at 280.67 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b9b579cd-0696-4491-8ba5-eeca61e0afb5")
+		)
+		(pin "1"
+			(uuid "79505e77-4078-4e70-870a-4214c8e3edfc")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 323.85 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f999565c-558f-44a4-b31c-77eb49390bd6")
+		(property "Reference" "#PWR085"
+			(at 323.85 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 323.85 96.266 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 323.85 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 323.85 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 323.85 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "985d7ee9-9bf4-4417-8abf-ad7f4e0e8e25")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "#PWR085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "User:MLCC 4.7uF 10V ±20% X5R 0402")
+		(at 337.82 91.44 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fea50665-ff4f-4bad-85c5-6dd682eaa576")
+		(property "Reference" "C93"
+			(at 334.518 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uF/10V"
+			(at 341.122 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 336.8548 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://partdb.conandllu.cn/en/part/538/info"
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Capacitors/MLCC"
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A475MP5NRNC"
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturing Status" ""
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB Footprint" "C0402"
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part-DB ID" "538"
+			(at 337.82 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4cf58735-3aef-465c-b382-29192cf824fc")
+		)
+		(pin "2"
+			(uuid "c0ac876a-88c1-4cc5-8e34-754c4dcb03dc")
+		)
+		(instances
+			(project "ZU3_SOM"
+				(path "/f96fb7c1-a69d-4c21-80ce-6cd1166191aa/5dcbfda9-f253-4e89-a01c-d9156c18cf01"
+					(reference "C93")
 					(unit 1)
 				)
 			)
